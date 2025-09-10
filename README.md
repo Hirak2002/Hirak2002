@@ -1,7 +1,7 @@
 # 💫 About Me:
 # ✨ **Hi, I’m Hirak**
 <br>
-I am a passionate Mobile App Developer with hands-on experience in building cross-platform applications. I enjoy solving real-world problems through clean code, scalable architectures, and modern technologies.<br><br>🛠️ Tech Stack<br><br>Mobile Development: React Native (1+ year), Kotlin & Jetpack Compose (6 months)<br><br>Backend & APIs: Node.js, RESTful APIs, Firebase<br><br>Other Tools: Git, GitHub, VS Code, Expo, Android Studio<br><br>💡 Interests<br><br>Mobile app performance optimization<br><br>Antenna optimization & wireless communication (academic research interest)<br><br>Exploring new frameworks and open-source contributions<br><br>🎯 What I’m Looking For<br><br>Opportunities where I can leverage my mobile development skills, contribute to innovative projects, and continue to grow as a developer while collaborating with diverse teams.
+I am a passionate Mobile App Developer with hands-on experience in building cross-platform applications. I enjoy solving real-world problems through clean code, scalable architectures, and modern technologies.
 
 
 ## 🌐 Socials:
